@@ -1,16 +1,16 @@
-## Hi there 👋
+# John Rath – GitHub
 
-<!--
-**kumachan79/kumachan79** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Personal Projects
+- Robotics, AI agents, homestead tools, experiments
+- [Kumaping](https://github.com/kumachan79/personal-Kumaping)
+- 
+## School Projects
+- [CIS210](https://github.com/kumachan79/school-CIS210) – C++ class work
 
-Here are some ideas to get you started:
+## Personal Work
+- [JavamanCoffee](https://github.com/kumachan79/work-JavamanCoffee) – PHP website
+- [LittleFigFarm] (work-littlefigfarm) - PHP Website
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+
+## Organization / Job Work
+- (future)
