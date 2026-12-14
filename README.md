@@ -2,14 +2,17 @@
 
 ## Personal Projects
 - Robotics, AI agents, homestead tools, experiments
-- [Kumaping](https://github.com/kumachan79/personal-Kumaping)
+- [Kumaping](personal-Kumaping)
 - 
 ## School Projects
-- [CIS210](https://github.com/kumachan79/school-CIS210) – C++ class work
+- [school-CS210](school-CS210) – Programming Languages / C++ class work
+- [school-CS250](school-CS250) - Software Development Lifecycle class work
+- [school-CS230](school-CS230) - Operating Platforms class work
+- [school-CS255](school-CS255) - System Analysis and Design class work
 
 ## Personal Work
-- [JavamanCoffee](https://github.com/kumachan79/work-JavamanCoffee) – PHP website
-- [LittleFigFarm] (work-littlefigfarm) - PHP Website
+- [JavamanCoffee](work-JavamanCoffee) – PHP website for the JavaMan Coffee Shop
+- [LittleFigFarm](work-littlefigfarm) - PHP Website for the Little Fig Farm
 
 
 ## Organization / Job Work
