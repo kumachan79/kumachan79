@@ -2,6 +2,9 @@
 
 ## Personal Projects
 - Robotics Projects
+  - RoboDog
+  - RoboCar
+  - AI Track Arm
 - AI agents, homestead tools, experiments
   
   
